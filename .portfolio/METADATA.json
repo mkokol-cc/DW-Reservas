@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "repository": {
+    "name": "DW-Reservas",
+    "url": "https://github.com/mkokol-cc/DW-Reservas",
+    "visibility": "PUBLIC",
+    "type": "frontend",
+    "status": "inactivo",
+    "is_demo": false,
+    "created_at": "2024-08-31",
+    "last_activity": "2024-09-15",
+    "default_branch": "main"
+  },
+  "technical": {
+    "languages": [
+      "HTML",
+      "SCSS",
+      "TypeScript"
+    ],
+    "frameworks": [
+      "Angular CLI workspace",
+      "Angular ^17.3.0",
+      "TypeScript"
+    ],
+    "libraries": [
+      "Angular Material",
+      "Chart.js/ng2-charts",
+      "RxJS"
+    ],
+    "databases": [],
+    "architecture": [],
+    "integrations": [],
+    "infrastructure": [],
+    "testing_tools": [
+      "Pruebas unitarias frontend (*.spec.ts)"
+    ],
+    "capabilities": [
+      "Consumo HTTP desde frontend Angular",
+      "HTTP Interceptors (Angular)",
+      "Routing SPA"
+    ]
+  },
+  "functional": {
+    "domain": "turnero/reservas/citas",
+    "main_objective": "Proyecto frontend en dominio turnero/reservas/citas (objetivo inferido).",
+    "implemented_features": [
+      "Capa/servicios de lógica de negocio (8 archivos detectados)",
+      "Interfaz frontend basada en componentes Angular (42 componentes)",
+      "Navegación por rutas SPA (7 rutas detectadas)",
+      "Presencia de pruebas automatizadas (11 archivos de test/spec)",
+      "Manejo de archivos/uploads (indicio)"
+    ],
+    "partial_features": [
+      "Pipeline CI/CD"
+    ],
+    "planned_features": []
+  },
+  "evaluation": {
+    "technical_complexity": 4,
+    "implementation_depth": 8,
+    "technical_quality": 5,
+    "professional_relevance": 6,
+    "portfolio_potential": 7,
+    "documentation_quality": 6,
+    "confidence": 8
+  },
+  "professional_profiles": [
+    "Frontend Developer",
+    "Angular Developer",
+    "QA Automation (básico)"
+  ],
+  "limitations": [
+    "No se observó configuración de CI/CD en los archivos inspeccionados.",
+    "Análisis basado en inspección remota por API de archivos clave (sin clonado ni ejecución); pueden existir módulos no cubiertos."
+  ],
+  "analysis": {
+    "date": "2026-12-09",
+    "version": 1,
+    "completeness": "alta (cobertura amplia de archivos clave)",
+    "files_inspected": 56,
+    "files_total": 200
+  }
+}
